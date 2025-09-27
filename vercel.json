@@ -1,0 +1,10 @@
+
+{
+  "version": 2,
+  "routes": [
+    { "src": "^/$", "dest": "/frontend/index.html" },
+    { "src": "^/onboarding$", "dest": "/frontend/onboarding.html" },
+    { "src": "^/api/ai/suggest$", "dest": "/api/ai/suggest.ts" },
+    { "src": "^/api/onboarding/verify-meta$", "dest": "/api/onboarding/verify-meta.ts" }
+  ]
+}
