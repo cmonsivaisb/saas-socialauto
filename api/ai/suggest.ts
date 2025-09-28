@@ -1,1 +1,0 @@
-// suggest.ts — función IA
